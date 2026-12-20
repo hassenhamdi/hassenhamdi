@@ -10,24 +10,24 @@
 
 # Hassen Hamdi
 
-**Small models. Measurable decisions.** I’m an independent AI developer and computer science graduate based in Tunisia. I build experiments around what a model can do when time, memory, and compute are part of the problem.
+I’m an independent AI developer and computer science graduate in Tunisia. I build voice and caption tools and test what runs well on everyday hardware.
 
 **[Portfolio](https://hassenhamdi.github.io/)** · **[Journal](https://hassenhamdi.github.io/journal/)** · **[LinkedIn](https://www.linkedin.com/in/hassenhamdi)**
 
-## NeuraWaves · Private project
+## [NeuraWaves](https://hassenhamdi.github.io/#neurawaves)
 
-I’m building a generative audio studio with **premium text-to-speech**, **speech-to-text**, **multilingual caption editing**, and **real-time voice AI**. More audio tools are planned. The studio is in development and its implementation is private.
+- **NeuraWaves Studio · Private, in development.** A workspace I’m building for premium text-to-speech, speech-to-text, multilingual caption editing, and real-time voice AI. More audio editing tools are planned.
+- **Neuraburn · Private, in development.** Renders timed, styled captions in multiple languages. In karaoke mode, each word is highlighted at its assigned time.
+- **[Fast local transcription](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast) · Public.** A local C++ runtime for Cohere Transcribe 2 Nano on CPU and CUDA. It matched the pinned reference text on all 28 clips in the [published benchmark](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md). That result does not measure timestamp accuracy.
+- **EchoChat · Private prototype.** A separate project for real-time voice conversations in multiple languages.
 
-## Featured experiment: [UNO S1 Duel](https://github.com/hassenhamdi/uno-s1-duel)
+## Public experiments
 
-What can a 0.8B decision model do if it chooses a legal move instead of writing a reply? This experiment puts it at a browser UNO table and compares its moves against random and hand-written players. [Read the field note](https://hassenhamdi.github.io/journal/bounded-choices/) for what the baseline shows, and what it doesn’t.
+- **[Omni](https://github.com/Neurawaves-dev/omni)** · A pre-alpha, open-source toolkit for making motion graphics, video, and audio in code. Its live lesson demo uses spoken cues to trigger visuals. [See examples](https://github.com/Neurawaves-dev/omni/tree/build/examples/gallery).
+- **[UNO S1 Duel](https://github.com/hassenhamdi/uno-s1-duel)** · A small model chooses among legal UNO moves instead of generating a reply. [Read what the experiment showed](https://hassenhamdi.github.io/journal/bounded-choices/).
+- **[CALLIC reproduction](https://github.com/hassenhamdi/callic)** · An unofficial PyTorch reproduction of a lossless image compressor that adapts to each image, with a notebook and correctness checks.
 
-## More public work
-
-- **[Omni](https://github.com/Neurawaves-dev/omni)** — Code-to-video, motion, and audio for coding agents. In live voice lessons, visual cues can land on spoken words, and the session can be rendered as video. [See examples](https://github.com/Neurawaves-dev/omni/tree/build/examples/gallery).
-
-- **[CALLIC reproduction](https://github.com/hassenhamdi/callic)** — An unofficial PyTorch reproduction of a learned lossless image compressor that adapts to each image. Start with the quickstart notebook and correctness tests.
-- **[Local transcription runtime](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast)** — Standalone C++ speech inference on CPU and CUDA, with a [published laptop benchmark](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md) and a 28-clip transcript agreement check.
+I write tools for coding agents and publish the test setup for experiments on model decisions and transcription speed. I use Codex, OpenCode, and Antigravity CLI (`agy`) to build, review, and test code.
 
 <details>
   <summary>What I’m exploring now</summary>
