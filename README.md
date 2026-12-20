@@ -1,27 +1,31 @@
+<p align="center">
+  <a href="https://hassenhamdi.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./art/signal-studies.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./art/signal-studies-light.svg">
+      <img src="./art/signal-studies.svg" width="984" alt="Hassen Hamdi — Signal Studies, volume two">
+    </picture>
+  </a>
+</p>
+
 # Hassen Hamdi
 
-![Signal Studies: a copper wireframe ridge on a dark green field.](./art/signal-studies.svg)
+**Small models. Measurable decisions.** I’m an independent AI developer and computer science graduate based in Tunisia. I build experiments around what a model can do when time, memory, and compute are part of the problem.
 
-I’m a computer science graduate based in Tunisia. I build experiments around questions I can test: **when should an agent search again, and what can a small model decide without generating a word?**
+**[Portfolio](https://hassenhamdi.github.io/)** · **[Journal](https://hassenhamdi.github.io/journal/)** · **[LinkedIn](https://www.linkedin.com/in/hassenhamdi)**
 
-[Explore my portfolio](https://hassenhamdi.github.io/) · [All repositories](https://github.com/hassenhamdi?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/hassenhamdi)
+## Featured experiment: [UNO S1 Duel](https://github.com/hassenhamdi/uno-s1-duel)
 
-## Three places to start
+What can a 0.8B decision model do if it chooses a legal move instead of writing a reply? This experiment puts it at a browser UNO table and compares its moves against random and hand-written players. [Read the field note](https://hassenhamdi.github.io/journal/bounded-choices/) for what the baseline shows, and what it doesn’t.
 
-**01 · [HyDRA](https://github.com/hassenhamdi/HyDRA) / Retrieval**
+## More public work
 
-An agent can break a question into smaller searches and revisit the evidence before answering. The repository includes a demo of the retrieval loop.
+- **[CALLIC reproduction](https://github.com/hassenhamdi/callic)** — An unofficial PyTorch reproduction of a learned lossless image compressor that adapts to each image. Start with the quickstart notebook and correctness tests.
+- **[SubSkills](https://github.com/hassenhamdi/subskills)** — A Gemini CLI extension that separates skill discovery from execution and caches the mapping.
 
-**02 · [UNO S1 Duel](https://github.com/hassenhamdi/uno-s1-duel) / Decisions**
+<details>
+  <summary>What I’m exploring now</summary>
 
-A small model chooses a legal card instead of writing a reply. A browser table and comparisons against random and hand-written players make its choices inspectable.
+I’m interested in real-time speech on consumer hardware: [the delay before the first sound](https://hassenhamdi.github.io/journal/first-sound/), what occupies memory, and what you give up to make a model smaller.
 
-**03 · [CALLIC reproduction](https://github.com/hassenhamdi/callic) / Compression**
-
-An unofficial PyTorch reproduction of a learned lossless image compressor that adapts to each image. Start with the quickstart notebook and the correctness tests.
-
-## What I’m exploring
-
-I’m interested in real-time speech and language models on consumer hardware: the delay before the first sound, the memory a model needs, and the quality it keeps when you make it smaller.
-
-I work in Arabic, English, and French. If one of these experiments overlaps with yours, [let’s compare notes](https://www.linkedin.com/in/hassenhamdi).
+</details>
