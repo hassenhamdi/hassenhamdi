@@ -23,6 +23,10 @@ What can a 0.8B decision model do if it chooses a legal move instead of writing 
 - **[CALLIC reproduction](https://github.com/hassenhamdi/callic)** — An unofficial PyTorch reproduction of a learned lossless image compressor that adapts to each image. Start with the quickstart notebook and correctness tests.
 - **[Local transcription runtime](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast)** — Standalone C++ speech inference on CPU and CUDA, with a [published laptop benchmark](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md) and a 28-clip transcript agreement check.
 
+## Private work
+
+**NeuraWaves** — A voice and multilingual caption studio in development. The source and implementation are private.
+
 <details>
   <summary>What I’m exploring now</summary>
 
