@@ -16,6 +16,8 @@ I’m an independent AI developer and computer science graduate in Tunisia. I bu
 
 ## [NeuraWaves](https://hassenhamdi.github.io/#neurawaves)
 
+Official website: [neurawaves.dev](https://neurawaves.dev/).
+
 - **NeuraWaves Studio · Private, in development.** A workspace I’m building for premium text-to-speech, speech-to-text, multilingual caption editing, and real-time voice AI. More audio editing tools are planned.
 - **Neuraburn · Private, in development.** Renders timed, styled captions in multiple languages. In karaoke mode, each word is highlighted at its assigned time.
 - **[Fast local transcription](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast) · Public.** A local C++ runtime for Cohere Transcribe 2 Nano on CPU and CUDA. It matched the pinned reference text on all 28 clips in the [published benchmark](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md). That result does not measure timestamp accuracy.
