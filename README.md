@@ -14,18 +14,20 @@
 
 **[Portfolio](https://hassenhamdi.github.io/)** · **[Journal](https://hassenhamdi.github.io/journal/)** · **[LinkedIn](https://www.linkedin.com/in/hassenhamdi)**
 
+## NeuraWaves · Private project
+
+I’m building a generative audio studio with **premium text-to-speech**, **speech-to-text**, **multilingual caption editing**, and **real-time voice AI**. More audio tools are planned. The studio is in development and its implementation is private.
+
 ## Featured experiment: [UNO S1 Duel](https://github.com/hassenhamdi/uno-s1-duel)
 
 What can a 0.8B decision model do if it chooses a legal move instead of writing a reply? This experiment puts it at a browser UNO table and compares its moves against random and hand-written players. [Read the field note](https://hassenhamdi.github.io/journal/bounded-choices/) for what the baseline shows, and what it doesn’t.
 
 ## More public work
 
+- **[Omni](https://github.com/Neurawaves-dev/omni)** — Code-to-video, motion, and audio for coding agents. In live voice lessons, visual cues can land on spoken words, and the session can be rendered as video. [See examples](https://github.com/Neurawaves-dev/omni/tree/build/examples/gallery).
+
 - **[CALLIC reproduction](https://github.com/hassenhamdi/callic)** — An unofficial PyTorch reproduction of a learned lossless image compressor that adapts to each image. Start with the quickstart notebook and correctness tests.
 - **[Local transcription runtime](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast)** — Standalone C++ speech inference on CPU and CUDA, with a [published laptop benchmark](https://github.com/Neurawaves-dev/cohere-transcribe-nano-fast/blob/main/docs/final-report.md) and a 28-clip transcript agreement check.
-
-## Private work
-
-**NeuraWaves** — A voice and multilingual caption studio in development. The source and implementation are private.
 
 <details>
   <summary>What I’m exploring now</summary>
